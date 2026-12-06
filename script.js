@@ -66,7 +66,7 @@ const whatsappShare = document.querySelector("[data-whatsapp-share]");
 
 whatsappShare.addEventListener("click", (event) => {
   event.preventDefault();
-  const pageUrl = "https://nicholas-academy.github.io";
+  const pageUrl = "https://bacteria254.github.io/nicholas-academy.github.io/";
   const message = `Visit the Northbridge High School website: ${pageUrl}`;
   window.open(`https://wa.me/?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
 });

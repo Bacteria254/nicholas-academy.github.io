@@ -100,7 +100,7 @@ document.querySelector("[data-whatsapp-order]").addEventListener("click", () => 
   }
   const items = bag.map((item) => `${item.name} — ${formatPrice(item.price)}`).join("\n");
   const total = formatPrice(bag.reduce((sum, item) => sum + item.price, 0));
-  const message = `Hello My Boutique, I would like to order:\n\n${items}\n\nTotal: ${total}`;
+  const message = `Hello Kelly's Boutique, I would like to order:\n\n${items}\n\nTotal: ${total}`;
   window.open(`https://wa.me/254759068878?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
 });
 

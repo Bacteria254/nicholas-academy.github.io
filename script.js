@@ -70,3 +70,12 @@ whatsappShare.addEventListener("click", (event) => {
   const message = `Visit the Northbridge High School website: ${pageUrl}`;
   window.open(`https://wa.me/?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
 });
+
+const admissionsForm = document.querySelector("[data-admissions-form]");
+const admissionsMessage = document.querySelector("[data-admissions-message]");
+
+admissionsForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  admissionsMessage.textContent = "Thank you. Our admissions team will contact you soon.";
+  admissionsForm.reset();
+});
